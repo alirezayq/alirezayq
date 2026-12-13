@@ -9,3 +9,5 @@ AI Automation, Cloudflare Workers/D1 & Programmatic Video Engineer. Fixed-price 
 Portfolio: https://alirezayaghobi.pages.dev/?for=automation&utm_source=github
 
 Product Hunt: https://www.producthunt.com/@alireza_yaghobi
+
+Reddit: https://www.reddit.com/user/Positive_One4844
